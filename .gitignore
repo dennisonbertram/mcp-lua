@@ -1,0 +1,51 @@
+# Lua
+*.lua.swp
+*.lua~
+luac.out
+
+# Object files
+*.o
+*.os
+*.ko
+*.obj
+*.elf
+
+# Shared objects
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+
+# LuaRocks
+*.rock
+*.rockspec
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test coverage
+luacov.*.out
+luacov.report.out
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Environment variables
+.env
+.env.local

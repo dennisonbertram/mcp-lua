@@ -1,0 +1,33 @@
+{
+  "library_name": "Model Context Protocol (MCP)",
+  "version": "draft",
+  "crawl_date": "2025-08-29",
+  "source_urls": [
+    "https://modelcontextprotocol.io/specification/draft/client/sampling",
+    "https://modelcontextprotocol.io/specification/draft/server/utilities/completion",
+    "https://modelcontextprotocol.io/specification/2025-06-18/server/utilities/completion",
+    "https://github.com/modelcontextprotocol/python-sdk",
+    "https://github.com/modelcontextprotocol/typescript-sdk"
+  ],
+  "capabilities_summary": [
+    "Client-side LLM sampling capabilities",
+    "Argument autocompletion for prompts and resources",
+    "Context-aware completion suggestions",
+    "IDE-like user experience with intelligent suggestions",
+    "JSON-RPC message protocol for both sampling and completion",
+    "Multi-modal content support (text, image, audio)",
+    "Model preference and priority system",
+    "Server-initiated sampling through createMessage calls",
+    "Security controls and user approval mechanisms",
+    "Nested agentic AI interactions",
+    "Fuzzy matching and caching for completion performance"
+  ],
+  "focus_areas": [
+    "Sampling feature specification",
+    "Completion feature specification and implementation",
+    "Message structures and API formats",
+    "Context-aware argument completion",
+    "Performance optimization for completions",
+    "Implementation examples in Python and TypeScript"
+  ]
+}

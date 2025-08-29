@@ -1,0 +1,137 @@
+{
+  "searchable_index": {
+    "sampling": {
+      "description": "Client-side LLM sampling capabilities allowing servers to request language model generations",
+      "keywords": ["sampling", "createMessage", "LLM", "language model", "generation"],
+      "file": "raw/sampling_specification.md",
+      "sections": [
+        "What is sampling and how it works",
+        "Message structures for requests and responses", 
+        "Required parameters for createMessage calls",
+        "LLM sampling capabilities specification",
+        "Implementation examples in Python and TypeScript"
+      ]
+    },
+    "completion": {
+      "description": "Argument autocompletion feature for prompts and resources with context-aware suggestions",
+      "keywords": ["completion", "complete", "autocompletion", "argument", "prompt", "resource", "context-aware"],
+      "file": "raw/completion_specification.md",
+      "sections": [
+        "What is completion and how it works",
+        "Message structures for completion requests and responses",
+        "Required parameters for completion/complete calls", 
+        "Argument completion for tools and prompts",
+        "Implementation examples and patterns"
+      ]
+    },
+    "completion_message_structures": {
+      "description": "JSON-RPC message formats for completion requests, responses, and errors",
+      "keywords": ["completion", "message", "JSON-RPC", "request", "response", "structure", "format"],
+      "file": "raw/completion_specification.md",
+      "sections": ["Server capability declaration", "Completion request structure", "Completion response structure", "Error response structure"]
+    },
+    "completion_complete": {
+      "description": "Core completion method for requesting argument suggestions with context",
+      "keywords": ["completion/complete", "parameters", "ref", "argument", "context"],
+      "file": "raw/completion_specification.md",
+      "sections": ["Required parameters", "Optional parameters", "Parameter validation", "Reference types"]
+    },
+    "argument_completion": {
+      "description": "Context-aware argument completion for prompts and tools with intelligent suggestions",
+      "keywords": ["argument", "completion", "context", "prompt", "tool", "suggestions", "completable"],
+      "file": "raw/completion_specification.md", 
+      "sections": ["Prompt argument completion", "Context-aware completion", "Tool integration", "Resource URI completion"]
+    },
+    "completion_performance": {
+      "description": "Performance optimization strategies for completion including caching and debouncing",
+      "keywords": ["performance", "caching", "debouncing", "fuzzy", "matching", "optimization"],
+      "file": "raw/completion_specification.md",
+      "sections": ["Fuzzy matching completion", "Caching completion results", "Debounced completion", "Performance patterns"]
+    },
+    "message_structures": {
+      "description": "JSON-RPC message formats for sampling requests, responses, and errors",
+      "keywords": ["message", "JSON-RPC", "request", "response", "structure", "format"],
+      "file": "raw/sampling_specification.md",
+      "sections": ["Client capability declaration", "Sampling request structure", "Sampling response structure", "Error response structure"]
+    },
+    "createMessage": {
+      "description": "Core sampling method for requesting LLM generations with parameters and options",
+      "keywords": ["createMessage", "parameters", "messages", "modelPreferences", "maxTokens"],
+      "file": "raw/sampling_specification.md", 
+      "sections": ["Required parameters", "Optional parameters", "Content type requirements", "Model preferences"]
+    },
+    "content_types": {
+      "description": "Multi-modal content support including text, image, and audio formats",
+      "keywords": ["text", "image", "audio", "base64", "mimeType", "multimodal"],
+      "file": "raw/sampling_specification.md",
+      "sections": ["Text content", "Image content", "Audio content"]
+    },
+    "model_selection": {
+      "description": "Model preference system with hints and priority-based selection",
+      "keywords": ["model", "preferences", "hints", "priority", "intelligence", "speed", "cost"],
+      "file": "raw/sampling_specification.md",
+      "sections": ["Model preferences details", "Model selection algorithm"]
+    },
+    "security": {
+      "description": "Security controls, user approval mechanisms, and safety measures for both sampling and completion",
+      "keywords": ["security", "approval", "consent", "validation", "rate limiting", "audit"],
+      "file": "raw/sampling_specification.md,raw/completion_specification.md", 
+      "sections": ["Security and approval mechanisms", "Error handling requirements", "Completion security considerations"]
+    },
+    "python_implementation": {
+      "description": "Python SDK examples for both server-side sampling requests and client-side handlers",
+      "keywords": ["python", "SDK", "server", "client", "handler", "implementation"],
+      "file": "raw/sampling_specification.md,raw/completion_specification.md",
+      "sections": ["Python SDK implementation", "Server-side usage", "Client-side handler", "Python completion handler"]
+    },
+    "typescript_implementation": {
+      "description": "TypeScript SDK examples with tool integration, multi-modal support, and completion",
+      "keywords": ["typescript", "SDK", "tool", "multimodal", "image", "analysis", "completion", "completable"],
+      "file": "raw/sampling_specification.md,raw/completion_specification.md",
+      "sections": ["TypeScript SDK implementation", "Server-side tool with sampling", "Client-side sampling handler", "Multi-modal example", "Completion implementation", "Completable arguments"]
+    },
+    "best_practices": {
+      "description": "Implementation guidelines for security, UX, error handling, and performance for both features",
+      "keywords": ["best practices", "guidelines", "security", "performance", "user experience", "optimization"],
+      "file": "raw/sampling_specification.md,raw/completion_specification.md",
+      "sections": ["Security best practices", "User experience guidelines", "Error handling patterns", "Performance optimization", "Completion best practices"]
+    },
+    "capabilities": {
+      "description": "Client and server capability declarations for sampling and completion features",
+      "keywords": ["capabilities", "initialization", "declaration", "support", "completions"],
+      "file": "raw/sampling_specification.md,raw/completion_specification.md",
+      "sections": ["Capability declaration", "LLM sampling capabilities", "Completion capabilities"]
+    }
+  },
+  "files": [
+    {
+      "name": "sampling_specification.md",
+      "description": "Complete technical specification for MCP sampling feature",
+      "path": "raw/sampling_specification.md",
+      "content_areas": [
+        "Sampling overview and workflow",
+        "Message structures and API formats", 
+        "Parameter specifications and requirements",
+        "Implementation examples and code samples",
+        "Security and best practice guidelines"
+      ]
+    },
+    {
+      "name": "completion_specification.md", 
+      "description": "Complete technical specification for MCP completion feature",
+      "path": "raw/completion_specification.md",
+      "content_areas": [
+        "Completion overview and workflow",
+        "Message structures for completion API",
+        "Parameter specifications and validation",
+        "Argument completion patterns and context awareness", 
+        "Performance optimization and implementation examples",
+        "Security guidelines and best practices"
+      ]
+    }
+  ],
+  "last_updated": "2025-08-29",
+  "total_sections": 15,
+  "implementation_languages": ["Python", "TypeScript"],
+  "spec_version": "draft"
+}
